@@ -14,7 +14,8 @@
   ],
   "statut": "publie",
   "video_id": "r92iashUKNM",
-  "date": "2026-12-19"
+  "date": "2026-12-19",
+  "statut_instagram": "a_publier"
  },
  {
   "fichier": "ep02-tour-eiffel.mp4",
@@ -29,7 +30,8 @@
    "série animée",
    "shorts"
   ],
-  "statut": "a_publier"
+  "statut": "a_publier",
+  "statut_instagram": "a_publier"
  },
  {
   "fichier": "ep03-marseille.mp4",
@@ -44,7 +46,8 @@
    "série animée",
    "shorts"
   ],
-  "statut": "a_publier"
+  "statut": "a_publier",
+  "statut_instagram": "a_publier"
  },
  {
   "fichier": "ep04-mont-saint-michel.mp4",
@@ -60,6 +63,7 @@
    "shorts"
   ],
   "statut": "a_publier",
-  "note": "Une 1re mise en ligne (id Kns_-m2c8c0) a été supprimée VOLONTAIREMENT par Mateo le 18/12 (les ép. 1-3 n'étaient pas encore publiés). Ce n'est PAS un problème de droits d'auteur : l'ignorer dans les vérifications et republier ce fichier normalement."
+  "note": "Une 1re mise en ligne (id Kns_-m2c8c0) a été supprimée VOLONTAIREMENT par Mateo le 18/12 (les ép. 1-3 n'étaient pas encore publiés). Ce n'est PAS un problème de droits d'auteur : l'ignorer dans les vérifications et republier ce fichier normalement.",
+  "statut_instagram": "a_publier"
  }
 ]
