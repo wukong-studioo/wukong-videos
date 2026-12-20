@@ -1,5 +1,21 @@
 [
  {
+  "fichier": "special-noel.mp4",
+  "titre": "Wukong – Spécial Noël 🎄 #shorts",
+  "description": "Le Roi Singe illumine le grand sapin et vous souhaite un joyeux Noël ! 🎄🐒\n\n#wukong #roisinge #animation #noel #joyeuxnoel\nMusique : Numbers – TEMPOREX",
+  "tags": [
+   "wukong",
+   "roi singe",
+   "animation",
+   "shorts",
+   "noel"
+  ],
+  "statut": "a_publier",
+  "statut_instagram": "a_publier",
+  "pas_avant": "2026-12-24",
+  "type": "special"
+ },
+ {
   "fichier": "ep01-paris.mp4",
   "titre": "Le Roi Singe se réveille à Paris… sans ses pouvoirs 🐒🗼 #shorts",
   "description": "Épisode 1 : Wukong, le Roi Singe, se réveille au pied de la tour Eiffel… mais il a perdu ses 7 pouvoirs. Sa quête à travers la France commence !\n\n#wukong #roisinge #animation #paris #toureiffel #france #shorts\n\nMusique : Numbers – TEMPOREX",
@@ -70,6 +86,62 @@
   ],
   "statut": "a_publier",
   "note": "Une 1re mise en ligne (id Kns_-m2c8c0) a été supprimée VOLONTAIREMENT par Mateo le 18/12 (les ép. 1-3 n'étaient pas encore publiés). Ce n'est PAS un problème de droits d'auteur : l'ignorer dans les vérifications et republier ce fichier normalement.",
+  "statut_instagram": "a_publier"
+ },
+ {
+  "fichier": "extrait-ep01.mp4",
+  "type": "extrait",
+  "titre": "Wukong – le moment fort de l'épisode 1",
+  "description": "Le moment fort de l'épisode 1 (Paris) ! L'épisode en entier est sur mon profil 🐒\n\n#wukong #roisinge #animation #extrait\nMusique : Numbers – TEMPOREX",
+  "tags": [
+   "wukong",
+   "roi singe",
+   "animation",
+   "shorts"
+  ],
+  "statut": "instagram_seulement",
+  "statut_instagram": "a_publier"
+ },
+ {
+  "fichier": "extrait-ep02.mp4",
+  "type": "extrait",
+  "titre": "Wukong – le moment fort de l'épisode 2",
+  "description": "Le moment fort de l'épisode 2 (la tour Eiffel) ! L'épisode en entier est sur mon profil 🐒\n\n#wukong #roisinge #animation #extrait\nMusique : Numbers – TEMPOREX",
+  "tags": [
+   "wukong",
+   "roi singe",
+   "animation",
+   "shorts"
+  ],
+  "statut": "instagram_seulement",
+  "statut_instagram": "a_publier"
+ },
+ {
+  "fichier": "extrait-ep03.mp4",
+  "type": "extrait",
+  "titre": "Wukong – le moment fort de l'épisode 3",
+  "description": "Le moment fort de l'épisode 3 (Marseille) ! L'épisode en entier est sur mon profil 🐒\n\n#wukong #roisinge #animation #extrait\nMusique : Numbers – TEMPOREX",
+  "tags": [
+   "wukong",
+   "roi singe",
+   "animation",
+   "shorts"
+  ],
+  "statut": "instagram_seulement",
+  "statut_instagram": "a_publier"
+ },
+ {
+  "fichier": "extrait-ep04.mp4",
+  "type": "extrait",
+  "titre": "Wukong – le moment fort de l'épisode 4",
+  "description": "Le moment fort de l'épisode 4 (le Mont-Saint-Michel) ! L'épisode en entier est sur mon profil 🐒\n\n#wukong #roisinge #animation #extrait\nMusique : Numbers – TEMPOREX",
+  "tags": [
+   "wukong",
+   "roi singe",
+   "animation",
+   "shorts"
+  ],
+  "statut": "instagram_seulement",
   "statut_instagram": "a_publier"
  }
 ]
