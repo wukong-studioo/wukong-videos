@@ -13,7 +13,10 @@
     "statut": "a_publier",
     "statut_instagram": "a_publier",
     "pas_avant": "2026-12-24",
-    "type": "special"
+    "type": "special",
+    "statut_tiktok": "programme",
+    "tiktok_date": "2026-12-24 08:00",
+    "buffer_id": "6b2835fb8a72b0de190bef57"
   },
   {
     "fichier": "ep01-paris.mp4",
