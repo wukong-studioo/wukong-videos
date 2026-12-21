@@ -134,11 +134,12 @@
     ],
     "statut": "instagram_seulement",
     "statut_instagram": "publie",
-    "statut_tiktok": "programme",
+    "statut_tiktok": "publie",
     "tiktok_date": "2026-12-21 18:30",
     "buffer_id": "6b27fd0b544619e1601d6748",
     "instagram_id": "18084358118729696",
-    "date_instagram": "2026-12-21"
+    "date_instagram": "2026-12-21",
+    "tiktok_id": "7721811536762703143"
   },
   {
     "fichier": "extrait-ep03.mp4",
