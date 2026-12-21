@@ -37,7 +37,8 @@
     "statut_instagram": "publie",
     "instagram_id": "18124149926103295",
     "date_instagram": "2026-12-19",
-    "statut_tiktok": "publie_par_mateo"
+    "statut_tiktok": "publie_par_mateo",
+    "playlist": true
   },
   {
     "fichier": "ep02-tour-eiffel.mp4",
@@ -58,7 +59,8 @@
     "date": "2026-12-20",
     "instagram_id": "17921758050492827",
     "date_instagram": "2026-12-20",
-    "statut_tiktok": "publie_par_mateo"
+    "statut_tiktok": "publie_par_mateo",
+    "playlist": true
   },
   {
     "fichier": "ep03-marseille.mp4",
@@ -73,11 +75,14 @@
       "série animée",
       "shorts"
     ],
-    "statut": "a_publier",
+    "statut": "publie",
     "statut_instagram": "publie",
     "instagram_id": "18137859262690992",
     "date_instagram": "2026-12-20",
-    "statut_tiktok": "publie_par_mateo"
+    "statut_tiktok": "publie_par_mateo",
+    "video_id": "-TiLbqDNEZo",
+    "date": "2026-12-21",
+    "playlist": true
   },
   {
     "fichier": "ep04-mont-saint-michel.mp4",
@@ -128,10 +133,12 @@
       "shorts"
     ],
     "statut": "instagram_seulement",
-    "statut_instagram": "a_publier",
+    "statut_instagram": "publie",
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-21 18:30",
-    "buffer_id": "6b27fd0b544619e1601d6748"
+    "buffer_id": "6b27fd0b544619e1601d6748",
+    "instagram_id": "18084358118729696",
+    "date_instagram": "2026-12-21"
   },
   {
     "fichier": "extrait-ep03.mp4",
@@ -182,10 +189,12 @@
       "shorts"
     ],
     "statut": "a_publier",
-    "statut_instagram": "a_publier",
+    "statut_instagram": "publie",
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-22 18:30",
-    "buffer_id": "6b27ff78c7a6e541bd4a25a8"
+    "buffer_id": "6b27ff78c7a6e541bd4a25a8",
+    "instagram_id": "17966709299997964",
+    "date_instagram": "2026-12-21"
   },
   {
     "fichier": "ep06-strasbourg.mp4",
