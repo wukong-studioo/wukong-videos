@@ -195,5 +195,33 @@
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-23 18:30",
     "buffer_id": "6b27ff781ade8fa540a8cf5a"
+  },
+  {
+    "fichier": "extrait-ep05.mp4",
+    "type": "extrait",
+    "titre": "Wukong – le moment fort de l'épisode 5",
+    "description": "Le moment fort de l'épisode 5 (Lyon) ! Pouvoir 4/7 : les yeux d'or 👁️✨ L'épisode en entier est sur mon profil 🐒\n\n#wukong #roisinge #animation #extrait\nMusique : Numbers – TEMPOREX",
+    "tags": [
+      "wukong",
+      "roi singe",
+      "animation",
+      "shorts"
+    ],
+    "statut": "instagram_seulement",
+    "statut_instagram": "a_publier"
+  },
+  {
+    "fichier": "extrait-ep06.mp4",
+    "type": "extrait",
+    "titre": "Wukong – le moment fort de l'épisode 6",
+    "description": "Le moment fort de l'épisode 6 (Strasbourg) ! Pouvoir 5/7 : les métamorphoses 🎄 L'épisode en entier est sur mon profil 🐒\n\n#wukong #roisinge #animation #extrait\nMusique : Numbers – TEMPOREX",
+    "tags": [
+      "wukong",
+      "roi singe",
+      "animation",
+      "shorts"
+    ],
+    "statut": "instagram_seulement",
+    "statut_instagram": "a_publier"
   }
 ]
