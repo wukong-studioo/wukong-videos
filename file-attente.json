@@ -257,5 +257,39 @@
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-25 12:00",
     "buffer_id": "6b28e8fb3f4646b74e24a843"
+  },
+  {
+    "fichier": "ep07-carcassonne.mp4",
+    "titre": "Épisode 7 : Wukong devient GÉANT à Carcassonne 🏰 Pouvoir 6/7 #shorts",
+    "description": "Épisode 7 : à Carcassonne, les remparts de la Cité s'écroulent sur les enfants… Wukong retrouve son 6e pouvoir : la force du géant ! 🏰🐒\nMots d'ici : « Adiu » = salut (occitan) · « Peuchère » = oh, le pauvre ! · « le cers » = le vent de Carcassonne · « chocolatine » = pain au chocolat 😉\n…mais à Paris, la couronne du Roi Singe a disparu 👀\n\n#wukong #roisinge #animation #carcassonne #shorts\n\nMusique : Numbers – TEMPOREX",
+    "tags": [
+      "wukong",
+      "roi singe",
+      "animation 3D",
+      "carcassonne",
+      "cité médiévale",
+      "géant",
+      "série animée",
+      "shorts"
+    ],
+    "miniature": "ep07-carcassonne.jpg",
+    "statut": "a_publier",
+    "statut_instagram": "a_publier",
+    "statut_tiktok": "a_programmer"
+  },
+  {
+    "fichier": "extrait-ep07.mp4",
+    "type": "extrait",
+    "titre": "Épisode 7 : Wukong devient géant – le moment fort",
+    "description": "Épisode 7 : le moment fort à Carcassonne ! Pouvoir 6/7 : la force du géant 🏰 L'épisode en entier est sur mon profil 🐒\n…mais à Paris, la couronne a disparu 👀\n\n#wukong #roisinge #animation #carcassonne\nMusique : Numbers – TEMPOREX",
+    "tags": [
+      "wukong",
+      "roi singe",
+      "animation",
+      "shorts"
+    ],
+    "statut": "instagram_seulement",
+    "statut_instagram": "a_publier",
+    "statut_tiktok": "a_programmer"
   }
 ]
