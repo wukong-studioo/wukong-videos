@@ -175,10 +175,12 @@
       "shorts"
     ],
     "statut": "instagram_seulement",
-    "statut_instagram": "a_publier",
+    "statut_instagram": "publie",
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-23 12:00",
-    "buffer_id": "6b28e8fa78db52723b9d11b7"
+    "buffer_id": "6b28e8fa78db52723b9d11b7",
+    "instagram_id": "17920146846594190",
+    "date_instagram": "2026-12-23"
   },
   {
     "fichier": "ep05-lyon.mp4",
@@ -194,13 +196,16 @@
       "série animée",
       "shorts"
     ],
-    "statut": "a_publier",
+    "statut": "publie",
     "statut_instagram": "publie",
     "statut_tiktok": "publie",
     "tiktok_date": "2026-12-22 18:30",
     "buffer_id": "6b27ff78c7a6e541bd4a25a8",
     "instagram_id": "17966709299997964",
-    "date_instagram": "2026-12-21"
+    "date_instagram": "2026-12-21",
+    "video_id": "zsD931qh4jQ",
+    "date": "2026-12-23",
+    "playlist": true
   },
   {
     "fichier": "ep06-strasbourg.mp4",
@@ -274,10 +279,12 @@
     ],
     "miniature": "ep07-carcassonne.jpg",
     "statut": "a_publier",
-    "statut_instagram": "a_publier",
+    "statut_instagram": "publie",
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-25 18:30",
-    "buffer_id": "6b2b8c4af246ed45ed074efd"
+    "buffer_id": "6b2b8c4af246ed45ed074efd",
+    "instagram_id": "18122003225101556",
+    "date_instagram": "2026-12-23"
   },
   {
     "fichier": "extrait-ep07.mp4",
