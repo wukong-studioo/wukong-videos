@@ -157,7 +157,7 @@
     ],
     "statut": "instagram_seulement",
     "statut_instagram": "publie",
-    "statut_tiktok": "programme",
+    "statut_tiktok": "publie",
     "tiktok_date": "2026-12-22 12:00",
     "buffer_id": "6b28e8f97a0966409e06e68c",
     "instagram_id": "17936601222161836",
@@ -196,7 +196,7 @@
     ],
     "statut": "a_publier",
     "statut_instagram": "publie",
-    "statut_tiktok": "programme",
+    "statut_tiktok": "publie",
     "tiktok_date": "2026-12-22 18:30",
     "buffer_id": "6b27ff78c7a6e541bd4a25a8",
     "instagram_id": "17966709299997964",
@@ -275,7 +275,9 @@
     "miniature": "ep07-carcassonne.jpg",
     "statut": "a_publier",
     "statut_instagram": "a_publier",
-    "statut_tiktok": "a_programmer"
+    "statut_tiktok": "programme",
+    "tiktok_date": "2026-12-25 18:30",
+    "buffer_id": "6b2b8c4af246ed45ed074efd"
   },
   {
     "fichier": "extrait-ep07.mp4",
