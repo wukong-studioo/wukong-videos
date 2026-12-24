@@ -10,13 +10,17 @@
       "shorts",
       "noel"
     ],
-    "statut": "a_publier",
-    "statut_instagram": "a_publier",
+    "statut": "publie",
+    "statut_instagram": "publie",
     "pas_avant": "2026-12-24",
     "type": "special",
     "statut_tiktok": "publie",
     "tiktok_date": "2026-12-24 08:00",
-    "buffer_id": "6b2835fb8a72b0de190bef57"
+    "buffer_id": "6b2835fb8a72b0de190bef57",
+    "video_id": "WH6ejV7GQlk",
+    "date": "2026-12-24",
+    "instagram_id": "18138701581667692",
+    "date_instagram": "2026-12-24"
   },
   {
     "fichier": "ep01-paris.mp4",
@@ -241,10 +245,12 @@
       "shorts"
     ],
     "statut": "instagram_seulement",
-    "statut_instagram": "a_publier",
+    "statut_instagram": "publie",
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-24 12:00",
-    "buffer_id": "6b28e8fa3f4646b74e24a842"
+    "buffer_id": "6b28e8fa3f4646b74e24a842",
+    "instagram_id": "17918867010479647",
+    "date_instagram": "2026-12-24"
   },
   {
     "fichier": "extrait-ep06.mp4",
