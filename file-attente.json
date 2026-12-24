@@ -308,5 +308,39 @@
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-26 12:00",
     "buffer_id": "6b2cddb019ced2050aa31208"
+  },
+  {
+    "fichier": "ep08-paris.mp4",
+    "titre": "Épisode 8 : Wukong reprend sa COURONNE à Paris 👑 LA FINALE #shorts",
+    "description": "Épisode 8 : à Paris, une ombre a volé la couronne du Roi Singe et éteint toutes les lumières… Wukong utilise tous ses pouvoirs en même temps ! 👑🐒 Fin de la saison 1.\nMot d'ici : « chelou » = louche, bizarre (verlan) 😉\n…mais les 7 joyaux de la couronne ont disparu, et à Rome, le Colisée vient de trembler 👀\n\n#wukong #roisinge #animation #paris #shorts\n\nMusique : Numbers – TEMPOREX",
+    "tags": [
+      "wukong",
+      "roi singe",
+      "animation 3D",
+      "paris",
+      "arc de triomphe",
+      "couronne",
+      "série animée",
+      "shorts"
+    ],
+    "miniature": "ep08-paris.jpg",
+    "statut": "a_publier",
+    "statut_instagram": "a_publier",
+    "statut_tiktok": "a_programmer"
+  },
+  {
+    "fichier": "extrait-ep08.mp4",
+    "type": "extrait",
+    "titre": "Épisode 8 : tous les pouvoirs de Wukong – le moment fort",
+    "description": "Épisode 8 : tous les pouvoirs en même temps ! Pouvoir 7/7 : la couronne du Roi Singe 👑 L'épisode en entier est sur mon profil 🐒\n…mais à Rome, le Colisée vient de trembler 👀\n\n#wukong #roisinge #animation #paris\nMusique : Numbers – TEMPOREX",
+    "tags": [
+      "wukong",
+      "roi singe",
+      "animation",
+      "shorts"
+    ],
+    "statut": "instagram_seulement",
+    "statut_instagram": "a_publier",
+    "statut_tiktok": "a_programmer"
   }
 ]
