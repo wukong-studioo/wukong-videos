@@ -14,7 +14,7 @@
     "statut_instagram": "a_publier",
     "pas_avant": "2026-12-24",
     "type": "special",
-    "statut_tiktok": "programme",
+    "statut_tiktok": "publie",
     "tiktok_date": "2026-12-24 08:00",
     "buffer_id": "6b2835fb8a72b0de190bef57"
   },
@@ -176,7 +176,7 @@
     ],
     "statut": "instagram_seulement",
     "statut_instagram": "publie",
-    "statut_tiktok": "programme",
+    "statut_tiktok": "publie",
     "tiktok_date": "2026-12-23 12:00",
     "buffer_id": "6b28e8fa78db52723b9d11b7",
     "instagram_id": "17920146846594190",
@@ -223,7 +223,7 @@
     ],
     "statut": "a_publier",
     "statut_instagram": "publie",
-    "statut_tiktok": "programme",
+    "statut_tiktok": "publie",
     "tiktok_date": "2026-12-23 18:30",
     "buffer_id": "6b27ff781ade8fa540a8cf5a",
     "instagram_id": "18160681117521381",
@@ -299,6 +299,8 @@
     ],
     "statut": "instagram_seulement",
     "statut_instagram": "a_publier",
-    "statut_tiktok": "a_programmer"
+    "statut_tiktok": "programme",
+    "tiktok_date": "2026-12-26 12:00",
+    "buffer_id": "6b2cddb019ced2050aa31208"
   }
 ]
