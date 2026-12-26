@@ -289,13 +289,16 @@
       "shorts"
     ],
     "miniature": "ep07-carcassonne.jpg",
-    "statut": "a_publier",
+    "statut": "publie",
     "statut_instagram": "publie",
     "statut_tiktok": "publie",
     "tiktok_date": "2026-12-25 18:30",
     "buffer_id": "6b2b8c4af246ed45ed074efd",
     "instagram_id": "18122003225101556",
-    "date_instagram": "2026-12-23"
+    "date_instagram": "2026-12-23",
+    "video_id": "VhJksD7Gm2Y",
+    "date": "2026-12-26",
+    "playlist": true
   },
   {
     "fichier": "extrait-ep07.mp4",
@@ -309,10 +312,12 @@
       "shorts"
     ],
     "statut": "instagram_seulement",
-    "statut_instagram": "a_publier",
+    "statut_instagram": "publie",
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-26 12:00",
-    "buffer_id": "6b2cddb019ced2050aa31208"
+    "buffer_id": "6b2cddb019ced2050aa31208",
+    "instagram_id": "18184684957443436",
+    "date_instagram": "2026-12-26"
   },
   {
     "fichier": "ep08-paris.mp4",
@@ -371,10 +376,12 @@
     ],
     "miniature": "ep09-rome.jpg",
     "statut": "a_publier",
-    "statut_instagram": "a_publier",
+    "statut_instagram": "publie",
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-27 18:30",
-    "buffer_id": "6b2e2f703b7750b7ea7b05a0"
+    "buffer_id": "6b2e2f703b7750b7ea7b05a0",
+    "instagram_id": "18114621395221404",
+    "date_instagram": "2026-12-26"
   },
   {
     "fichier": "extrait-ep09.mp4",
