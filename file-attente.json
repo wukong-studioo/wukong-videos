@@ -358,7 +358,7 @@
     ],
     "statut": "instagram_seulement",
     "statut_instagram": "publie",
-    "statut_tiktok": "programme",
+    "statut_tiktok": "publie",
     "tiktok_date": "2026-12-27 12:00",
     "buffer_id": "6b2e2f70b153ef714d178941",
     "instagram_id": "17943482841410128",
@@ -382,7 +382,7 @@
     "miniature": "ep09-rome.jpg",
     "statut": "a_publier",
     "statut_instagram": "publie",
-    "statut_tiktok": "programme",
+    "statut_tiktok": "publie",
     "tiktok_date": "2026-12-27 18:30",
     "buffer_id": "6b2e2f703b7750b7ea7b05a0",
     "instagram_id": "18114621395221404",
@@ -484,6 +484,8 @@
     ],
     "statut": "instagram_seulement",
     "statut_instagram": "a_publier",
-    "statut_tiktok": "a_programmer"
+    "statut_tiktok": "programme",
+    "tiktok_date": "2026-12-30 18:30",
+    "buffer_id": "6b3223ac566862e1b5b7f34b"
   }
 ]
