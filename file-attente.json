@@ -494,5 +494,42 @@
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-30 18:30",
     "buffer_id": "6b3223ac566862e1b5b7f34b"
+  },
+  {
+    "fichier": "ep12-londres.mp4",
+    "titre": "Épisode 12 : ce corbeau REMBOBINE tous les coups de Wukong ⏪ Londres #shorts",
+    "description": "Épisode 12 : à Londres, le temps s'est arrêté… sauf pour Wukong ! ⏰🐒 Et le corbeau rembobine tous ses coups ⏪ Joyau 4/7 : le saphir.\nMots d'ici : « blimey » = mince alors · « mate » = mon pote 😉\n…mais à Venise, l'eau monte et tout le monde porte un masque 👀\n\n#wukong #roisinge #animation #londres #shorts\n\nMusique : Numbers – TEMPOREX",
+    "tags": [
+      "wukong",
+      "roi singe",
+      "animation 3D",
+      "londres",
+      "big ben",
+      "corbeau",
+      "combat",
+      "arrêter le temps",
+      "série animée",
+      "shorts"
+    ],
+    "miniature": "ep12-londres.jpg",
+    "statut": "a_publier",
+    "statut_instagram": "a_publier",
+    "statut_tiktok": "a_programmer"
+  },
+  {
+    "fichier": "extrait-ep12.mp4",
+    "type": "extrait",
+    "titre": "Épisode 12 : 47 essais contre le corbeau qui rembobine – le moment fort",
+    "description": "Épisode 12 : essai 1… essai 2… essai 47 ! ⏪ Comment battre celui qui rembobine le temps ? Joyau 4/7 : le saphir. L'épisode en entier est sur mon profil 🐒\n…mais à Venise, l'eau monte 👀\n\n#wukong #roisinge #animation #londres\nMusique : Numbers – TEMPOREX",
+    "tags": [
+      "wukong",
+      "roi singe",
+      "animation",
+      "combat",
+      "shorts"
+    ],
+    "statut": "instagram_seulement",
+    "statut_instagram": "a_publier",
+    "statut_tiktok": "a_programmer"
   }
 ]
