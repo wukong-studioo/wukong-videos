@@ -405,7 +405,7 @@
     ],
     "statut": "instagram_seulement",
     "statut_instagram": "publie",
-    "statut_tiktok": "programme",
+    "statut_tiktok": "publie",
     "tiktok_date": "2026-12-28 12:00",
     "buffer_id": "6b2f80c373b72b98a4091b81",
     "instagram_id": "18445734802198286",
@@ -429,7 +429,7 @@
     "miniature": "ep10-liege.jpg",
     "statut": "a_publier",
     "statut_instagram": "publie",
-    "statut_tiktok": "programme",
+    "statut_tiktok": "publie",
     "tiktok_date": "2026-12-28 18:30",
     "buffer_id": "6b30d30ad0309689436c53a7",
     "instagram_id": "18119689748614797",
@@ -514,7 +514,9 @@
     "miniature": "ep12-londres.jpg",
     "statut": "a_publier",
     "statut_instagram": "a_publier",
-    "statut_tiktok": "a_programmer"
+    "statut_tiktok": "programme",
+    "tiktok_date": "2026-12-31 18:30",
+    "buffer_id": "6b33753cf01cea63a0e999aa"
   },
   {
     "fichier": "extrait-ep12.mp4",
