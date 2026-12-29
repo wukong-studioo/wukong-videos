@@ -427,13 +427,16 @@
       "shorts"
     ],
     "miniature": "ep10-liege.jpg",
-    "statut": "a_publier",
+    "statut": "publie",
     "statut_instagram": "publie",
     "statut_tiktok": "publie",
     "tiktok_date": "2026-12-28 18:30",
     "buffer_id": "6b30d30ad0309689436c53a7",
     "instagram_id": "18119689748614797",
-    "date_instagram": "2026-12-27"
+    "date_instagram": "2026-12-27",
+    "video_id": "KHpKUWboSYk",
+    "date": "2026-12-29",
+    "playlist": true
   },
   {
     "fichier": "extrait-ep10.mp4",
@@ -448,10 +451,12 @@
       "shorts"
     ],
     "statut": "instagram_seulement",
-    "statut_instagram": "a_publier",
+    "statut_instagram": "publie",
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-29 12:00",
-    "buffer_id": "6b30d30abdeb1936449dabcd"
+    "buffer_id": "6b30d30abdeb1936449dabcd",
+    "instagram_id": "18140258999510561",
+    "date_instagram": "2026-12-29"
   },
   {
     "fichier": "ep11-barcelone.mp4",
@@ -513,10 +518,12 @@
     ],
     "miniature": "ep12-londres.jpg",
     "statut": "a_publier",
-    "statut_instagram": "a_publier",
+    "statut_instagram": "publie",
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-31 18:30",
-    "buffer_id": "6b33753cf01cea63a0e999aa"
+    "buffer_id": "6b33753cf01cea63a0e999aa",
+    "instagram_id": "17916230862304918",
+    "date_instagram": "2026-12-29"
   },
   {
     "fichier": "extrait-ep12.mp4",
