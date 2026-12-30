@@ -474,13 +474,16 @@
       "shorts"
     ],
     "miniature": "ep11-barcelone.jpg",
-    "statut": "a_publier",
+    "statut": "publie",
     "statut_instagram": "publie",
     "statut_tiktok": "publie",
     "tiktok_date": "2026-12-29 18:30",
     "buffer_id": "6b30d30b3e18cd5004985770",
     "instagram_id": "17949385116391935",
-    "date_instagram": "2026-12-28"
+    "date_instagram": "2026-12-28",
+    "video_id": "U4apKH38wEE",
+    "date": "2026-12-30",
+    "playlist": true
   },
   {
     "fichier": "extrait-ep11.mp4",
@@ -495,10 +498,12 @@
       "shorts"
     ],
     "statut": "instagram_seulement",
-    "statut_instagram": "a_publier",
+    "statut_instagram": "publie",
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-30 18:30",
-    "buffer_id": "6b3223ac566862e1b5b7f34b"
+    "buffer_id": "6b3223ac566862e1b5b7f34b",
+    "instagram_id": "18098610941701935",
+    "date_instagram": "2026-12-30"
   },
   {
     "fichier": "ep12-londres.mp4",
