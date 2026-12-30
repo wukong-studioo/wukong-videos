@@ -452,7 +452,7 @@
     ],
     "statut": "instagram_seulement",
     "statut_instagram": "publie",
-    "statut_tiktok": "programme",
+    "statut_tiktok": "publie",
     "tiktok_date": "2026-12-29 12:00",
     "buffer_id": "6b30d30abdeb1936449dabcd",
     "instagram_id": "18140258999510561",
@@ -476,7 +476,7 @@
     "miniature": "ep11-barcelone.jpg",
     "statut": "a_publier",
     "statut_instagram": "publie",
-    "statut_tiktok": "programme",
+    "statut_tiktok": "publie",
     "tiktok_date": "2026-12-29 18:30",
     "buffer_id": "6b30d30b3e18cd5004985770",
     "instagram_id": "17949385116391935",
@@ -539,6 +539,8 @@
     ],
     "statut": "instagram_seulement",
     "statut_instagram": "a_publier",
-    "statut_tiktok": "a_programmer"
+    "statut_tiktok": "programme",
+    "tiktok_date": "2027-01-01 18:30",
+    "buffer_id": "6b34c6b4816c717eb78de991"
   }
 ]
