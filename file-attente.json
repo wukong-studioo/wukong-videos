@@ -522,13 +522,16 @@
       "shorts"
     ],
     "miniature": "ep12-londres.jpg",
-    "statut": "a_publier",
+    "statut": "publie",
     "statut_instagram": "publie",
     "statut_tiktok": "programme",
     "tiktok_date": "2026-12-31 18:30",
     "buffer_id": "6b33753cf01cea63a0e999aa",
     "instagram_id": "17916230862304918",
-    "date_instagram": "2026-12-29"
+    "date_instagram": "2026-12-29",
+    "video_id": "t4ghHlof80Q",
+    "date": "2026-12-31",
+    "playlist": true
   },
   {
     "fichier": "extrait-ep12.mp4",
@@ -543,9 +546,11 @@
       "shorts"
     ],
     "statut": "instagram_seulement",
-    "statut_instagram": "a_publier",
+    "statut_instagram": "publie",
     "statut_tiktok": "programme",
     "tiktok_date": "2027-01-01 18:30",
-    "buffer_id": "6b34c6b4816c717eb78de991"
+    "buffer_id": "6b34c6b4816c717eb78de991",
+    "instagram_id": "18233666470335095",
+    "date_instagram": "2026-12-31"
   }
 ]
